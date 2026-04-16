@@ -100,13 +100,9 @@ For developers: The plugin exposes REST API endpoints for programmatic access:
 * `GET/POST /wp-json/classic-menu-sync-for-block/v1/settings/{post_id}` - Manage sync settings
 * `POST /wp-json/classic-menu-sync-for-block/v1/sync/{post_id}/{menu_id}` - Trigger sync operation
 
-== Support ==
+== Links ==
 
-For support, feature requests, or bug reports, please visit: https://weblazer.fr
+* **WordPress.org**: https://wordpress.org/plugins/classic-menu-sync-for-block
+* **GitHub**: https://github.com/WEBLAZER/classic-menu-sync-for-block
 
-== GitHub ==
-
-This plugin is available on GitHub: https://github.com/WEBLAZER/classic-menu-sync-for-block
-
-You can contribute, report issues, or download the latest version from the repository.
 

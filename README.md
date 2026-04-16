@@ -94,11 +94,10 @@ Yes, you can link multiple Navigation blocks to the same classic menu.
 
 The Navigation block will retain its last synced content. You can manually update it or link it to a different menu.
 
-## GitHub Repository
+## Links
 
-This plugin is available on GitHub: [https://github.com/WEBLAZER/classic-menu-sync-for-block](https://github.com/WEBLAZER/classic-menu-sync-for-block)
-
-You can contribute, report issues, or download the latest version from the repository.
+* **WordPress.org:** [https://wordpress.org/plugins/classic-menu-sync-for-block](https://wordpress.org/plugins/classic-menu-sync-for-block)
+* **GitHub Repository:** [https://github.com/WEBLAZER/classic-menu-sync-for-block](https://github.com/WEBLAZER/classic-menu-sync-for-block)
 
 ## Support
 
