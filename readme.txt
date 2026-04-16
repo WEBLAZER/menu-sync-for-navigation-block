@@ -2,9 +2,9 @@
 Contributors: weblazer
 Tags: navigation, menu, blocks, gutenberg, sync
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,6 +66,10 @@ Yes, as long as the menu plugins work with WordPress's standard menu system.
 2. Menu selection dropdown with sync options including "Do not sync" and available classic menus
 
 == Changelog ==
+
+= 1.0.2 - 2026-04-16 =
+* ✅ Verified compatibility with WordPress 7.0.
+* 🚀 Maintenance release.
 
 = 1.0.1 =
 * Updated tested up to WordPress 6.9

@@ -4,7 +4,7 @@
  * Plugin URI: https://github.com/WEBLAZER/classic-menu-sync-for-block
  * GitHub Plugin URI: https://github.com/WEBLAZER/classic-menu-sync-for-block
  * Description: Automatically synchronizes Navigation blocks with classic menus using WordPress native import system.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: weblazer
  * Author URI: https://profiles.wordpress.org/weblazer/
  * License: GPL v2 or later
@@ -12,7 +12,7 @@
  * Text Domain: classic-menu-sync-for-block
  * Domain Path: /languages
  * Requires at least: 6.0
- * Tested up to: 6.9
+ * Tested up to: 7.0
  * Requires PHP: 7.4
  */
 
@@ -40,7 +40,7 @@ class Classic_Menu_Sync_For_Block {
 			'classic-menu-sync-for-block',
 			plugins_url( 'assets/editor.js', __FILE__ ),
 			array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-i18n', 'wp-block-editor', 'wp-compose', 'wp-hooks', 'wp-api-fetch' ),
-			'1.0.1',
+			'1.0.2',
 			true
 		);
 
@@ -48,7 +48,7 @@ class Classic_Menu_Sync_For_Block {
 			'classic-menu-sync-for-block',
 			plugins_url( 'assets/editor.css', __FILE__ ),
 			array(),
-			'1.0.1'
+			'1.0.2'
 		);
 
 		// Pass available menus to JavaScript

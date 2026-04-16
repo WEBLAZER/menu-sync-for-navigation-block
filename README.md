@@ -114,6 +114,10 @@ GPL v2 or later - https://www.gnu.org/licenses/gpl-2.0.html
 
 ## Changelog
 
+### 1.0.2 - 2026-04-16
+* ✅ Verified compatibility with WordPress 7.0.
+* 🚀 Maintenance release.
+
 ### 1.0.1
 * Updated tested up to WordPress 6.9
 * Translated all plugin files to English
