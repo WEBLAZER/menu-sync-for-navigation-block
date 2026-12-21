@@ -1,10 +1,11 @@
 === Classic Menu Sync for Block ===
 Contributors: weblazer
+Donate link: https://ko-fi.com/weblazer
 Tags: navigation, menu, blocks, gutenberg, sync
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +22,8 @@ Classic Menu Sync for Block bridges the gap between classic WordPress menus and 
 * **Block Editor integration** - Easy-to-use controls directly in the Navigation block sidebar
 
 Perfect for sites transitioning from classic themes to block themes, or for developers who want to maintain both classic and block-based navigation systems.
+
+If this plugin saves you time, you can [leave a review on WordPress.org](https://wordpress.org/support/plugin/classic-menu-sync-for-block/reviews/#new-post) or [support development on Ko-fi](https://ko-fi.com/weblazer).
 
 == Key Features ==
 
@@ -66,6 +69,10 @@ Yes, as long as the menu plugins work with WordPress's standard menu system.
 2. Menu selection dropdown with sync options including "Do not sync" and available classic menus
 
 == Changelog ==
+
+= 1.0.3 - 2026-12-21 =
+* Added a non-intrusive WordPress.org review notice (shown after 7 days) and Ko-fi support link.
+* Added `Donate link` to `readme.txt` and updated `Tested up to` to 7.2.
 
 = 1.0.2 - 2026-04-16 =
 * ✅ Verified compatibility with WordPress 7.0.
